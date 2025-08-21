@@ -6,7 +6,11 @@ const Navbar = () => {
 
   const navLinks = [
     { href: "/", label: "Home" },
-    { href: "/feedback", label: "Feedback" },
+    { href: "/about", label: "About" },
+    { href: "/projects", label: "Projects" },
+    { href: "/events", label: "Events" },
+    { href: "/volunteer", label: "Volunteer" },
+    { href: "/contact", label: "Contact" },
   ];
 
   const authLinks = [
